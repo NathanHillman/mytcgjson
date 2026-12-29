@@ -27,7 +27,7 @@ IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 PREVIEW_LINK_RE = re.compile(r'<a class="tcg-(?:card|set)-link" href="[^"]+" data-(?:card|set)-preview="[^"]+">.*?</a>')
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.+)$")
-PROJECT_URL = "https://github.com/NathanHillman/mytcgjson"
+PROJECT_URL = "https://github.com/HanClinto/tcgjson"
 
 
 STYLE = """
